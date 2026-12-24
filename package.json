@@ -33,7 +33,7 @@
   "dependencies": {
     "@semantic-release/git": "^11",
     "conventional-changelog-conventionalcommits": "^10",
-    "semantic-release": "^25"
+    "semantic-release": "^26"
   },
   "devDependencies": {
     "@commitlint/cli": "^21",
