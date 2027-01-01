@@ -28,7 +28,8 @@
     "lint:git": "commitlint --from origin/main --to HEAD",
     "lint:js": "eslint",
     "lint:md": "markdownlint . --ignore-path .gitignore",
-    "lint:pkg": "sort-package-json --check"
+    "lint:pkg": "sort-package-json --check",
+    "test": "node test/config.test.js"
   },
   "dependencies": {
     "@semantic-release/git": "^12",
